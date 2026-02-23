@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Admin User",
+      "role": "admin",
+      "email": "admin@test.com"
+    },
+    {
+      "id": "u2",
+      "name": "Normal User",
+      "role": "user",
+      "email": "user@test.com"
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "name": "CRM System",
+      "userId": "u2",
+      "description": "asdad"
+    },
+    {
+      "id": "a940",
+      "name": "Testing Person",
+      "description": "ddd",
+      "userId": "u1"
+    },
+    {
+      "id": "791b",
+      "name": "22",
+      "description": "www",
+      "userId": "u2"
+    }
+  ],
+  "statuses": [
+    {
+      "id": "s1",
+      "name": "To Do",
+      "order": 1
+    },
+    {
+      "id": "s2",
+      "name": "In Progress",
+      "order": 2
+    },
+    {
+      "id": "s3",
+      "name": "Done",
+      "order": 3
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t1",
+      "projectId": "p1",
+      "title": "Create login pages",
+      "statusId": "s1",
+      "assignee": "u2"
+    },
+    {
+      "id": "527a",
+      "projectId": "p1",
+      "title": "goto hall",
+      "assignee": "u2",
+      "statusId": "s2"
+    },
+    {
+      "id": "d763",
+      "projectId": "a940",
+      "title": "ththt",
+      "assignee": "n3",
+      "statusId": "s1"
+    }
+  ]
+}
