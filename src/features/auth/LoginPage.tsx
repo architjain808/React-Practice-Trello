@@ -2,14 +2,14 @@ import { useForm } from "react-hook-form";
 import { useDispatch } from "react-redux";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
-import { login } from "../../store/authSlice";
-import "./login.scss";
+import { login } from "./authSlice";
+import "./LoginPage.scss";
 
 type Inputs = {
   email: string;
 };
 
-function Login() {
+function LoginPage() {
   const dispatch = useDispatch();
   const navigate = useNavigate();
   const {
@@ -64,11 +64,11 @@ function Login() {
         </div>
 
         <button type="submit" disabled={isSubmitting}>
-          {isSubmitting ? "Logging in..." : "Login"}
+          Login
         </button>
       </form>
     </div>
   );
 }
 
-export default Login;
+export default LoginPage;

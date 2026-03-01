@@ -1,8 +1,8 @@
 import { useParams, useNavigate } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
-import { getProjectById } from "../../features/projects/projectApi";
+import { getProjectById } from "./projectApi";
 
-const ProjectDetail = () => {
+const ProjectDetailPage = () => {
   const { projectId } = useParams();
   const navigate = useNavigate();
 
@@ -39,4 +39,4 @@ const ProjectDetail = () => {
   );
 };
 
-export default ProjectDetail;
+export default ProjectDetailPage;

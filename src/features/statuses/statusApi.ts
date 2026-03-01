@@ -1,10 +1,5 @@
-import { api } from "./api";
-
-export interface Status {
-  id: string;
-  name: string;
-  order: number;
-}
+import { api } from "../../services/api";
+import type { Status } from "./types";
 
 export const statusApi = {
   getStatuses: async () => {

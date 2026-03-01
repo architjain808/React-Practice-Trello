@@ -1,11 +1,11 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
-import { getProjects, deleteProject } from "../../features/projects/projectApi";
-import type { Project } from "../../features/projects/projectApi";
+import { getProjects, deleteProject } from "./projectApi";
+import type { Project } from "./types";
 import { useSelector } from "react-redux";
 import type { RootState } from "../../store/store";
 import { Link, useNavigate } from "react-router-dom";
 
-const ProjectList = () => {
+const ProjectListPage = () => {
   const { user } = useSelector((state: RootState) => state.auth);
   const queryClient = useQueryClient();
   const navigate = useNavigate();
@@ -38,7 +38,7 @@ const ProjectList = () => {
       );
       return { previousProjects };
     },
-    onError: (err, id, context) => {
+    onError: (err, _id, context) => {
       if (context?.previousProjects) {
         queryClient.setQueryData(["projects"], context.previousProjects);
       }
@@ -102,4 +102,4 @@ const ProjectList = () => {
   );
 };
 
-export default ProjectList;
+export default ProjectListPage;

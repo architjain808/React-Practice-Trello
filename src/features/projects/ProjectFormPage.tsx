@@ -1,11 +1,7 @@
 import { useForm } from "react-hook-form";
 import { useNavigate, useParams } from "react-router-dom";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import {
-  createProject,
-  updateProject,
-  getProjectById,
-} from "../../features/projects/projectApi";
+import { createProject, updateProject, getProjectById } from "./projectApi";
 import { useSelector } from "react-redux";
 import type { RootState } from "../../store/store";
 import { useEffect } from "react";
@@ -15,7 +11,7 @@ interface FormData {
   description: string;
 }
 
-const ProjectForm = () => {
+const ProjectFormPage = () => {
   const { projectId } = useParams();
   const navigate = useNavigate();
   const queryClient = useQueryClient();
@@ -107,4 +103,4 @@ const ProjectForm = () => {
   );
 };
 
-export default ProjectForm;
+export default ProjectFormPage;

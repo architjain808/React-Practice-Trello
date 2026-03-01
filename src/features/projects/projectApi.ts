@@ -1,11 +1,5 @@
 import { api } from "../../services/api";
-
-export interface Project {
-  id: string;
-  name: string;
-  description: string;
-  userId: string;
-}
+import type { Project } from "./types";
 
 export const getProjects = () => api.get<Project[]>("/projects");
 export const getProjectById = (id: string) =>

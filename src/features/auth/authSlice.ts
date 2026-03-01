@@ -1,17 +1,6 @@
 import { createSlice } from "@reduxjs/toolkit";
 import type { PayloadAction } from "@reduxjs/toolkit";
-
-export type User = {
-  id: string;
-  name: string;
-  role: "admin" | "user";
-  email: string;
-};
-
-export type AuthState = {
-  user: User | null;
-  isAuthenticated: boolean;
-};
+import type { User, AuthState } from "./types";
 
 const initialState: AuthState = {
   user: JSON.parse(localStorage.getItem("user") || "null"),

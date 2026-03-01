@@ -1,7 +1,7 @@
 import { NavLink } from "react-router-dom";
 import { useSelector, useDispatch } from "react-redux";
 import type { RootState } from "../store/store";
-import { logout } from "../store/authSlice";
+import { logout } from "../features/auth/authSlice";
 
 const Sidebar = () => {
   const { user } = useSelector((state: RootState) => state.auth);
